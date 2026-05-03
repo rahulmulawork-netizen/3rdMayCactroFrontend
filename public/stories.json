@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "thumbnail": "https://picsum.photos/id/10/100/100",
+    "image": "https://picsum.photos/id/10/400/800",
+    "username": "nature_lover"
+  },
+  {
+    "id": 2,
+    "thumbnail": "https://picsum.photos/id/20/100/100",
+    "image": "https://picsum.photos/id/20/400/800",
+    "username": "desk_setup"
+  },
+  {
+    "id": 3,
+    "thumbnail": "https://picsum.photos/id/30/100/100",
+    "image": "https://picsum.photos/id/30/400/800",
+    "username": "coffee_mug"
+  },
+  {
+    "id": 4,
+    "thumbnail": "https://picsum.photos/id/40/100/100",
+    "image": "https://picsum.photos/id/40/400/800",
+    "username": "cat_person"
+  },
+  {
+    "id": 5,
+    "thumbnail": "https://picsum.photos/id/50/100/100",
+    "image": "https://picsum.photos/id/50/400/800",
+    "username": "city_streets"
+  }
+]
