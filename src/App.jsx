@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import StoryViewer from './components/StoryViewer';
 import './App.css';
 
@@ -13,14 +13,19 @@ function App() {
       .then(data => setStories(data))
       .catch(err => {
         console.error("Error fetching stories:", err);
-        // Fallback data if JSON fails to load (e.g. CORS/local issues)
+        // fallback just in case the json fails (like cors issues)
         setStories([
-          { "id": 1, "thumbnail": "https://picsum.photos/id/10/100/100", "image": "https://picsum.photos/id/10/400/800", "username": "nature_lover" },
-          { "id": 2, "thumbnail": "https://picsum.photos/id/20/100/100", "image": "https://picsum.photos/id/20/400/800", "username": "desk_setup" },
-          { "id": 3, "thumbnail": "https://picsum.photos/id/30/100/100", "image": "https://picsum.photos/id/30/400/800", "username": "coffee_mug" },
-          { "id": 4, "thumbnail": "https://picsum.photos/id/40/100/100", "image": "https://picsum.photos/id/40/400/800", "username": "cat_person" },
-          { "id": 5, "thumbnail": "https://picsum.photos/id/50/100/100", "image": "https://picsum.photos/id/50/400/800", "username": "city_streets" }
-        ]);
+          { "id": 1, "thumbnail": "https://loremflickr.com/100/100/football", "image": "https://loremflickr.com/1080/1920/football", "username": "football" },
+          { "id": 2, "thumbnail": "https://loremflickr.com/100/100/stars", "image": "https://loremflickr.com/1080/1920/stars", "username": "stars" },
+          { "id": 3, "thumbnail": "https://loremflickr.com/100/100/space", "image": "https://loremflickr.com/1080/1920/space", "username": "space" },
+          { "id": 4, "thumbnail": "https://loremflickr.com/100/100/cat", "image": "https://loremflickr.com/1080/1920/cat", "username": "cat" },
+          { "id": 5, "thumbnail": "https://loremflickr.com/100/100/city", "image": "https://loremflickr.com/1080/1920/city", "username": "city" },
+          { "id": 6, "thumbnail": "https://loremflickr.com/100/100/cars", "image": "https://loremflickr.com/1080/1920/cars", "username": "cars" },
+          { "id": 7, "thumbnail": "https://loremflickr.com/100/100/bike", "image": "https://loremflickr.com/1080/1920/bike", "username": "bike" },
+          { "id": 8, "thumbnail": "https://loremflickr.com/100/100/flower", "image": "https://loremflickr.com/1080/1920/flower", "username": "flower" },
+          { "id": 9, "thumbnail": "https://loremflickr.com/100/100/travel", "image": "https://loremflickr.com/1080/1920/travel", "username": "travel" },
+          { "id": 10, "thumbnail": "https://loremflickr.com/100/100/chess", "image": "https://loremflickr.com/1080/1920/chess", "username": "chess" }
+        ])
       });
   }, []);
 
@@ -34,19 +39,23 @@ function App() {
   };
 
   const nextStory = () => {
-    if (currentIndex !== null && currentIndex < stories.length - 1) {
-      setCurrentIndex(currentIndex + 1);
-      setViewedStories(prev => new Set([...prev, currentIndex + 1]));
-    } else {
-      closeStory();
-    }
+    setCurrentIndex(prevIndex => {
+      if (prevIndex !== null && prevIndex < stories.length - 1) {
+        setViewedStories(prevViewed => new Set([...prevViewed, prevIndex + 1]));
+        return prevIndex + 1;
+      }
+      return null;
+    });
   };
 
   const prevStory = () => {
-    if (currentIndex !== null && currentIndex > 0) {
-      setCurrentIndex(currentIndex - 1);
-      setViewedStories(prev => new Set([...prev, currentIndex - 1]));
-    }
+    setCurrentIndex(prevIndex => {
+      if (prevIndex !== null && prevIndex > 0) {
+        setViewedStories(prevViewed => new Set([...prevViewed, prevIndex - 1]));
+        return prevIndex - 1;
+      }
+      return prevIndex;
+    });
   };
 
   return (
@@ -57,8 +66,8 @@ function App() {
         </div>
         <div className="story-list">
           {stories.map((story, index) => (
-            <div 
-              key={story.id} 
+            <div
+              key={story.id}
               className={`story-item ${viewedStories.has(index) ? 'viewed' : ''}`}
               onClick={() => openStory(index)}
             >

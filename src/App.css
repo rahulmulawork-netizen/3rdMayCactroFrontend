@@ -5,7 +5,7 @@
   flex-direction: column;
 }
 
-/* Header & Story List */
+/* header and story list */
 .story-header {
   border-bottom: 1px solid #efefef;
   background: #fff;
@@ -29,11 +29,11 @@
   gap: 16px;
   padding: 0 16px;
   overflow-x: auto;
-  scrollbar-width: none; /* Firefox */
+  scrollbar-width: none; /* firefox */
 }
 
 .story-list::-webkit-scrollbar {
-  display: none; /* Chrome */
+  display: none; /* chrome */
 }
 
 .story-item {
@@ -83,7 +83,7 @@
   white-space: nowrap;
 }
 
-/* Feed Placeholders */
+/* placeholders for the feed */
 .feed {
   flex: 1;
   padding: 16px;

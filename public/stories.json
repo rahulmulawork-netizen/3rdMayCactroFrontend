@@ -1,32 +1,62 @@
 [
   {
     "id": 1,
-    "thumbnail": "https://picsum.photos/id/10/100/100",
-    "image": "https://picsum.photos/id/10/400/800",
-    "username": "nature_lover"
+    "thumbnail": "https://loremflickr.com/100/100/soccer",
+    "image": "https://loremflickr.com/1080/1920/soccer",
+    "username": "soccer"
   },
   {
     "id": 2,
-    "thumbnail": "https://picsum.photos/id/20/100/100",
-    "image": "https://picsum.photos/id/20/400/800",
-    "username": "desk_setup"
+    "thumbnail": "https://loremflickr.com/100/100/stars",
+    "image": "https://loremflickr.com/1080/1920/stars",
+    "username": "stars"
   },
   {
     "id": 3,
-    "thumbnail": "https://picsum.photos/id/30/100/100",
-    "image": "https://picsum.photos/id/30/400/800",
-    "username": "coffee_mug"
+    "thumbnail": "https://loremflickr.com/100/100/space",
+    "image": "https://loremflickr.com/1080/1920/space",
+    "username": "space"
   },
   {
     "id": 4,
-    "thumbnail": "https://picsum.photos/id/40/100/100",
-    "image": "https://picsum.photos/id/40/400/800",
-    "username": "cat_person"
+    "thumbnail": "https://loremflickr.com/100/100/cat",
+    "image": "https://loremflickr.com/1080/1920/cat",
+    "username": "cat"
   },
   {
     "id": 5,
-    "thumbnail": "https://picsum.photos/id/50/100/100",
-    "image": "https://picsum.photos/id/50/400/800",
-    "username": "city_streets"
+    "thumbnail": "https://loremflickr.com/100/100/icecream",
+    "image": "https://loremflickr.com/1080/1920/icecream",
+    "username": "icecream"
+  },
+  {
+    "id": 6,
+    "thumbnail": "https://loremflickr.com/100/100/car",
+    "image": "https://loremflickr.com/1080/1920/car",
+    "username": "car"
+  },
+  {
+    "id": 7,
+    "thumbnail": "https://loremflickr.com/100/100/bike",
+    "image": "https://loremflickr.com/1080/1920/bike",
+    "username": "bike"
+  },
+  {
+    "id": 8,
+    "thumbnail": "https://loremflickr.com/100/100/flower",
+    "image": "https://loremflickr.com/1080/1920/flower",
+    "username": "flower"
+  },
+  {
+    "id": 9,
+    "thumbnail": "https://loremflickr.com/100/100/travel",
+    "image": "https://loremflickr.com/1080/1920/travel",
+    "username": "travel"
+  },
+  {
+    "id": 10,
+    "thumbnail": "https://loremflickr.com/100/100/chess",
+    "image": "https://loremflickr.com/1080/1920/chess",
+    "username": "chess"
   }
 ]
